@@ -1,0 +1,10 @@
+{
+  "name": "@ricardo-br-it/lgpd-gdpr-cookie-privacy-auditor",
+  "version": "1.0.0",
+  "description": "Scans websites continuously for unauthorized trackers, dark patterns, and missing LGPD/GDPR disclosures.",
+  "main": "index.js",
+  "bin": {
+    "lgpd-gdpr-cookie-privacy-auditor": "./index.js"
+  },
+  "license": "MIT"
+}

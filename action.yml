@@ -1,0 +1,14 @@
+name: 'LGPD & GDPR Cookie + Privacy Auditor'
+description: 'Scans websites continuously for unauthorized trackers, dark patterns, and missing LGPD/GDPR disclosures.'
+author: 'Ricardo-BR-IT'
+branding:
+  icon: 'zap'
+  color: 'purple'
+inputs:
+  target_payload:
+    description: 'JSON or URL payload to process'
+    required: false
+    default: '{}'
+runs:
+  using: 'node20'
+  main: 'index.js'
